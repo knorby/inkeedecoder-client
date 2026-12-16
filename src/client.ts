@@ -638,5 +638,5 @@ export function createInkeedecoderClient(
 
 function pageOf(opts: ListQuery | undefined): number {
   const p = opts?.page ?? 1;
-  return p < 1 ? 1 : p;
+  return Math.max(p, 1);
 }
